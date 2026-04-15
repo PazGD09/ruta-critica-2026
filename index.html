@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruta Crítica 2026-2 | CECICM FES Acatlán</title>
+  <meta name="description" content="Concurso Ruta Crítica 2026-2 — Rally de desafíos de Ingeniería Civil organizado por el CECICM FES Acatlán y el Programa de Ingeniería Civil de la UNAM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <span class="brand-mark">RC</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Ruta Crítica</span>
+          <span class="brand-sub">2026-2 · CECICM Acatlán</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="#presentacion">Presentación</a>
+        <a href="#dinamica">Dinámica</a>
+        <a href="#reglas">Reglas</a>
+        <a href="#premiacion">Premiación</a>
+        <a href="#cronograma">Cronograma</a>
+        <a href="#inscripcion" class="nav-cta">Inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="hero-tag">FES ACATLÁN · UNAM</span>
+      <h1 class="hero-title">
+        <span class="title-line">Concurso</span>
+        <span class="title-main">Ruta Crítica</span>
+        <span class="title-edition">2026-2</span>
+      </h1>
+      <p class="hero-desc">
+        Un rally de desafíos de Ingeniería Civil donde la teoría sale del aula y se convierte en estrategia, precisión y trabajo en equipo.
+      </p>
+      <div class="hero-info">
+        <div class="hero-info-item">
+          <span class="info-label">Fecha</span>
+          <span class="info-value">30 de abril de 2026</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="info-label">Hora</span>
+          <span class="info-value">14:30 hrs</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="info-label">Sede</span>
+          <span class="info-value">Auditorio Edificio A-1</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#inscripcion" class="btn btn-primary">Inscribir mi equipo</a>
+        <a href="#presentacion" class="btn btn-ghost">Conocer el concurso</a>
+      </div>
+
+      <!-- Cuenta regresiva -->
+      <div class="countdown" id="countdown" aria-label="Tiempo restante para el concurso">
+        <div class="cd-item"><span class="cd-num" id="cd-days">--</span><span class="cd-label">Días</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-item"><span class="cd-num" id="cd-hours">--</span><span class="cd-label">Horas</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-item"><span class="cd-num" id="cd-mins">--</span><span class="cd-label">Min</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-item"><span class="cd-num" id="cd-secs">--</span><span class="cd-label">Seg</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRESENTACIÓN ============ -->
+  <section class="section" id="presentacion">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">01 · Presentación</span>
+        <h2 class="section-title">El terreno donde la ingeniería se pone a prueba</h2>
+      </header>
+      <div class="prose-grid">
+        <div class="prose">
+          <p>
+            Bienvenidos a <strong>Ruta Crítica</strong>, el circuito de desafíos diseñado para estudiantes de Ingeniería Civil. En este evento, la teoría abandona las aulas y se traslada al terreno de juego, donde el ingenio, la precisión y el trabajo en equipo se convierten en las herramientas clave para alcanzar el éxito.
+          </p>
+          <p>
+            A lo largo del recorrido, los participantes deberán superar una serie de estaciones estratégicas. Avanzar no dependerá únicamente de la velocidad: será indispensable resolver desafíos técnicos que pondrán a prueba sus conocimientos y habilidades.
+          </p>
+          <p>
+            Este no es solo un concurso de conocimientos; es una simulación de la vida profesional. Aquí, un error de cálculo no solo resta puntos, sino que detiene el avance de todo el equipo. Solo aquellos que demuestren <strong>resiliencia técnica, pensamiento analítico y trabajo en equipo</strong> lograrán cruzar la meta.
+          </p>
+        </div>
+        <aside class="callout">
+          <h3>Organizado por</h3>
+          <ul>
+            <li>Programa de Ingeniería Civil FES Acatlán</li>
+            <li>CECICM Acatlán — Capítulo Estudiantil del Colegio de Ingenieros Civiles de México</li>
+          </ul>
+          <h3>Dirigido a</h3>
+          <p>Estudiantes inscritos en la carrera de Ingeniería Civil de la FES Acatlán y estudiantes miembros de Clubes de Estudiantes del CICM de otras universidades.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OBJETIVOS ============ -->
+  <section class="section section-alt" id="objetivos">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">02 · Objetivos</span>
+        <h2 class="section-title">¿Qué buscamos con Ruta Crítica?</h2>
+      </header>
+      <div class="obj-general">
+        <p>
+          Fomentar la aplicación práctica de conocimientos de ingeniería civil mediante la resolución de problemas técnicos en un entorno dinámico, promoviendo el <strong>trabajo en equipo, el pensamiento crítico y la toma de decisiones bajo presión</strong>.
+        </p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◆</div>
+          <h3>Integrar</h3>
+          <p>Conocimientos teóricos aplicados en situaciones prácticas reales.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>Analizar</h3>
+          <p>Desarrollar habilidades de análisis y resolución de problemas.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>Colaborar</h3>
+          <p>Fortalecer el trabajo colaborativo entre los integrantes del equipo.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◉</div>
+          <h3>Simular</h3>
+          <p>Reproducir condiciones reales del ejercicio profesional del ingeniero civil.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DINÁMICA ============ -->
+  <section class="section" id="dinamica">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">03 · Dinámica</span>
+        <h2 class="section-title">Un rally por estaciones dentro de la FES Acatlán</h2>
+      </header>
+      <div class="prose-grid">
+        <div class="prose">
+          <p>
+            El evento consiste en un rally por estaciones dentro de la Facultad de Estudios Superiores Acatlán. En cada estación, los equipos deberán resolver problemas y desafíos de ingeniería que pondrán a prueba sus conocimientos y habilidades.
+          </p>
+          <p>
+            Al completar correctamente cada reto, recibirán un <strong>acertijo</strong> que les permitirá avanzar a la siguiente estación. El progreso dependerá tanto de la precisión en las respuestas como de la eficiencia en su ejecución.
+          </p>
+          <p>
+            <strong>Resultará ganador</strong> el equipo que complete correctamente la ruta en el menor tiempo posible. En caso de empate, se resolverá con un ejercicio de ingeniería adicional.
+          </p>
+        </div>
+        <div class="areas">
+          <h3>Áreas de conocimiento</h3>
+          <ul class="area-list">
+            <li><span>🏛️</span> Estructuras</li>
+            <li><span>⛰️</span> Geotecnia</li>
+            <li><span>💧</span> Hidráulica</li>
+            <li><span>🏗️</span> Construcción</li>
+            <li><span>📐</span> Ciencias Básicas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARTICIPANTES + REGLAS ============ -->
+  <section class="section section-alt" id="reglas">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">04 · Bases</span>
+        <h2 class="section-title">Participantes y reglamento</h2>
+      </header>
+
+      <div class="split">
+        <div class="split-col">
+          <h3 class="split-title">Participantes</h3>
+          <ul class="rules-list">
+            <li>La competencia se realizará en <strong>equipos</strong>.</li>
+            <li>Cada equipo debe estar conformado por <strong>mínimo 3 y máximo 5 integrantes</strong>.</li>
+            <li>Todos los integrantes deben estar debidamente inscritos en Ingeniería Civil Acatlán o en la Universidad que representan.</li>
+            <li>Se permiten equipos mixtos con estudiantes de distintos semestres.</li>
+            <li>Cada estudiante podrá participar únicamente en un equipo.</li>
+            <li>Cada equipo deberá ser bautizado con un <strong>nombre creativo y respetuoso</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="split-col">
+          <h3 class="split-title">Reglas del concurso</h3>
+          <ul class="rules-list">
+            <li>Se permite el uso de <strong>calculadoras científicas</strong>.</li>
+            <li>Cada equipo deberá traer lápices, bolígrafos, borradores, sacapuntas y reglas.</li>
+            <li>Al inicio se entregará un <strong>formulario autorizado</strong>; no se permiten formularios adicionales.</li>
+            <li>No se permite el uso de celulares, computadoras, tabletas ni cualquier otra herramienta externa no autorizada.</li>
+            <li>No se permite recibir ayuda de personas ajenas al equipo.</li>
+            <li>Se deberá mantener en todo momento una actitud de respeto hacia organizadores, jueces y participantes.</li>
+            <li>Se deberá seguir la ruta establecida sin omitir estaciones.</li>
+            <li>Cualquier incumplimiento podrá derivar en <strong>penalización o descalificación</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="eval-box">
+        <h3>Criterios de evaluación</h3>
+        <div class="eval-grid">
+          <div><strong>Exactitud</strong><span>de las respuestas</span></div>
+          <div><strong>Cumplimiento</strong><span>de las reglas</span></div>
+          <div><strong>Tiempo</strong><span>total de ejecución</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PREMIACIÓN ============ -->
+  <section class="section" id="premiacion">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">05 · Premiación</span>
+        <h2 class="section-title">Reconocimiento y premios en efectivo</h2>
+      </header>
+
+      <div class="podium">
+        <div class="podium-place second">
+          <div class="medal">2°</div>
+          <h3>Segundo lugar</h3>
+          <p class="prize">$1,000 MXN</p>
+          <span>+ Diploma de reconocimiento</span>
+        </div>
+        <div class="podium-place first">
+          <div class="medal">1°</div>
+          <h3>Primer lugar</h3>
+          <p class="prize">$1,500 MXN</p>
+          <span>+ Diploma de reconocimiento</span>
+        </div>
+        <div class="podium-place third">
+          <div class="medal">3°</div>
+          <h3>Tercer lugar</h3>
+          <p class="prize">$500 MXN</p>
+          <span>+ Diploma de reconocimiento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JURADO ============ -->
+  <section class="section section-alt" id="jurado">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">06 · Jurado</span>
+        <h2 class="section-title">Miembros del jurado</h2>
+      </header>
+      <div class="jury-grid">
+        <div class="jury-card">
+          <div class="jury-avatar">DA</div>
+          <h3>Dra. Damaris Sarahí Arias Lara</h3>
+        </div>
+        <div class="jury-card">
+          <div class="jury-avatar">SL</div>
+          <h3>Dr. Saúl Estevan López Ríos</h3>
+        </div>
+        <div class="jury-card">
+          <div class="jury-avatar">JN</div>
+          <h3>Ing. José Luis Nava Hernández</h3>
+        </div>
+        <div class="jury-card">
+          <div class="jury-avatar">FC</div>
+          <h3>Mtro. Francisco Javier Castillo Guerrero</h3>
+        </div>
+        <div class="jury-card">
+          <div class="jury-avatar">AB</div>
+          <h3>Ing. Alan Kristofer Benites Ángeles</h3>
+        </div>
+      </div>
+      <p class="jury-note">
+        Cualquier situación no prevista en la convocatoria será evaluada y resuelta por el jurado del concurso. Las decisiones emitidas serán <strong>definitivas e inapelables</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CRONOGRAMA ============ -->
+  <section class="section" id="cronograma">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker">07 · Cronograma</span>
+        <h2 class="section-title">Fechas clave</h2>
+      </header>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">14 de abril de 2026</span>
+            <h3>Publicación de la convocatoria</h3>
+            <p>Redes sociales del Programa de Ingeniería Civil FES Acatlán y CECICM FES Acatlán.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">15 al 22 de abril de 2026</span>
+            <h3>Registro de equipos</h3>
+            <p>Coordinación del Programa de Ingeniería Civil FES Acatlán. Cupo limitado a 10 equipos.</p>
+          </div>
+        </div>
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">30 de abril de 2026 · 14:30 hrs</span>
+            <h3>Concurso y premiación</h3>
+            <p>Auditorio Edificio A-1, Facultad de Estudios Superiores Acatlán.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSCRIPCIÓN ============ -->
+  <section class="section section-dark" id="inscripcion">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-kicker light">08 · Inscripción</span>
+        <h2 class="section-title light">Pre-registra a tu equipo</h2>
+        <p class="section-lead">
+          Llena el siguiente formulario con los datos de tu equipo. Una vez confirmada la pre-inscripción, el equipo de <strong>CECICM Acatlán</strong> se pondrá en contacto con el titular para realizar el pago en la Coordinación de Ingeniería Civil.
+        </p>
+      </header>
+
+      <div class="insc-grid">
+        <aside class="insc-info">
+          <h3>Información importante</h3>
+          <ul class="info-list">
+            <li><strong>Cupo:</strong> solo 10 equipos por orden de registro.</li>
+            <li><strong>Cuota:</strong> $300 MXN por equipo, pagados en efectivo al momento del registro presencial.</li>
+            <li><strong>Registro presencial:</strong> Coordinación de Ingeniería Civil, del 14 al 22 de abril de 2026.</li>
+            <li>La inscripción se considerará completa únicamente una vez realizado el pago.</li>
+            <li>Los recursos recaudados se destinarán al fondo de premiación.</li>
+          </ul>
+          <div class="contact-card">
+            <h4>¿Dudas?</h4>
+            <p>Escríbenos a través de las redes sociales del <strong>CECICM FES Acatlán</strong> o acude directamente a la Coordinación de Ingeniería Civil.</p>
+          </div>
+        </aside>
+
+        <form class="insc-form" id="inscripcionForm" novalidate>
+          <!-- Datos del equipo -->
+          <fieldset>
+            <legend>Datos del equipo</legend>
+            <div class="form-row">
+              <label class="field">
+                <span>Nombre del equipo <i>*</i></span>
+                <input type="text" name="teamName" required maxlength="60" placeholder="Ej. Los Dinámicos" />
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Titular -->
+          <fieldset>
+            <legend>Titular del equipo</legend>
+            <div class="form-row split-2">
+              <label class="field">
+                <span>Nombre completo <i>*</i></span>
+                <input type="text" name="leaderName" required placeholder="Nombre y apellidos" />
+              </label>
+              <label class="field">
+                <span>Número de cuenta <i>*</i></span>
+                <input type="text" name="leaderAccount" required pattern="[0-9]{9}" maxlength="9" placeholder="9 dígitos" />
+              </label>
+            </div>
+            <div class="form-row split-2">
+              <label class="field">
+                <span>Semestre <i>*</i></span>
+                <select name="leaderSemester" required>
+                  <option value="">Selecciona...</option>
+                  <option>1°</option><option>2°</option><option>3°</option>
+                  <option>4°</option><option>5°</option><option>6°</option>
+                  <option>7°</option><option>8°</option><option>9°</option><option>10°</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Celular del titular <i>*</i></span>
+                <input type="tel" name="leaderPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10 dígitos" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="field">
+                <span>Correo institucional <i>*</i></span>
+                <input type="email" name="leaderEmail" required placeholder="ejemplo@comunidad.unam.mx" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="field">
+                <span>Universidad / Capítulo <i>*</i></span>
+                <select name="university" required>
+                  <option value="">Selecciona...</option>
+                  <option>FES Acatlán — UNAM</option>
+                  <option>Otro Club Estudiantil del CICM</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Integrantes -->
+          <fieldset>
+            <legend>Integrantes del equipo</legend>
+            <p class="fieldset-note">El equipo debe tener entre <strong>3 y 5 integrantes en total</strong> (incluido el titular). Agrega del 2° al 5° integrante según corresponda.</p>
+
+            <div id="members-container"></div>
+
+            <button type="button" id="add-member" class="btn btn-outline btn-small">+ Añadir integrante</button>
+          </fieldset>
+
+          <!-- Aceptación -->
+          <fieldset class="terms">
+            <label class="checkbox">
+              <input type="checkbox" name="terms" required />
+              <span>He leído y acepto las bases, reglas y consideraciones del concurso Ruta Crítica 2026-2.</span>
+            </label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-large">Enviar pre-inscripción</button>
+            <p class="form-privacy">Los datos serán utilizados únicamente con fines de registro y contacto por el CECICM Acatlán.</p>
+          </div>
+
+          <!-- Mensaje de confirmación -->
+          <div class="form-success" id="form-success" hidden>
+            <h3>¡Pre-inscripción recibida!</h3>
+            <p>Gracias por registrar a tu equipo. El CECICM Acatlán se pondrá en contacto con el titular para confirmar los detalles y coordinar el pago de la inscripción.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ruta Crítica 2026-2</h3>
+        <p>Concurso organizado por el Programa de Ingeniería Civil y el CECICM FES Acatlán — UNAM.</p>
+      </div>
+      <div>
+        <h4>Ubicación</h4>
+        <p>Auditorio Edificio A-1<br/>Facultad de Estudios Superiores Acatlán, UNAM</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul class="footer-links">
+          <li><a href="#presentacion">Presentación</a></li>
+          <li><a href="#reglas">Reglas</a></li>
+          <li><a href="#premiacion">Premiación</a></li>
+          <li><a href="#inscripcion">Inscripción</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CECICM FES Acatlán — Colegio de Ingenieros Civiles de México · Capítulo Estudiantil Acatlán</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
